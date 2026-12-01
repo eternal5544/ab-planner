@@ -10,3 +10,7 @@
 ## 2026-11-26
 - Navigation: active tab lifts slightly with a soft blue glow and smooth color transition.
 - Details: today's calendar cell gently pulses a crimson glow; completed homework checks get a green glow and pop.
+
+## 2026-12-01
+- Hero title: slow soft gradient sheen across the heading (respects reduced motion).
+- Cards: faint diagonal highlight gradient for depth.
