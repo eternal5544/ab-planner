@@ -14,3 +14,7 @@
 ## 2026-12-01
 - Hero title: slow soft gradient sheen across the heading (respects reduced motion).
 - Cards: faint diagonal highlight gradient for depth.
+
+## 2026-12-02
+- Inputs: crimson focus ring with soft glow.
+- Toggle switches: glowing blue when on, springy slide transition.
